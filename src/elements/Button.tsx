@@ -8,6 +8,7 @@ type Props = {
     small?: boolean,
     color?: string, 
     background?: string, 
+    borderColor?: string,
     text?: string, 
     onPress: ((event: GestureResponderEvent) => void | Promise<void>), 
     disabled? : boolean,
@@ -20,7 +21,7 @@ type Props = {
     info?: boolean,
 }
 
-export const Btn = ({ small = false, color, background, text, onPress, disabled = false, icon, secondary = false, tertiary = false, danger = false, warning = false, success = false, info = false }: Props) => {
+export const Btn = ({ small = false, color, background, borderColor, text, onPress, disabled = false, icon, secondary = false, tertiary = false, danger = false, warning = false, success = false, info = false }: Props) => {
     const [isLoading, setIsLoading] = useState(false);
     const styles = useStyles();
     const theme = useTheme();
@@ -49,6 +50,7 @@ export const Btn = ({ small = false, color, background, text, onPress, disabled 
                 //Petit
                 small && styles.buttonSmall,
                 { backgroundColor: backgroundColor},
+                borderColor != null && { borderWidth: 1, borderColor },
                 {flexDirection: 'row', alignItems: 'center', gap: theme.gap / 2},
             ]}>
             
