@@ -1,6 +1,6 @@
 {
 	"name": "react-native-klistra-ui",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"description": "Librairie de composants React Native avec thème light / dark",
 	"author": "Clément Lauer",
 	"license": "MIT",
@@ -45,7 +45,7 @@
 	},
 	"scripts": {
 		"prepare": "bob build",
-		"postinstall": "node scripts/ensure-image-size-shim.js",
+		"ensure-image-size-shim": "node scripts/ensure-image-size-shim.js",
 		"build": "bob build",
 		"typecheck": "tsc --noEmit",
 		"start": "expo start",
@@ -73,7 +73,7 @@
 		"typescript": "^5.8.0"
 	},
 	"dependencies": {
-		"@react-native-community/datetimepicker": "9.1.0",
+		"@react-native-community/datetimepicker": "^9.1.0",
 		"react-native-collapsible": "^1.6.2"
 	},
 	"overrides": {
